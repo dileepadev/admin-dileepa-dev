@@ -13,6 +13,17 @@ Changes are organized into the following categories:
 
 Unreleased changes go here.
 
+## [v2.1.1] - 2026-12-31
+
+> [!NOTE]
+> A security update, matching the Next.js version `dileepa-dev` moves to. No screen, action or API
+> call changes. See [issue #13](https://github.com/dileepadev/admin-dileepa-dev/issues/13).
+
+### Security
+
+- Next.js 16.3.2 → 16.5.3, with the affected transitive packages. `npm audit` reports no known
+  vulnerabilities.
+
 ## [v2.1.0] - 2026-11-03
 
 ### Changed
@@ -306,6 +317,7 @@ limit, offset }` on collections, `{ error: { code, message, details } }` on fail
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/admin-dileepa-dev/branches
+[v2.1.1]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.1
 [v2.1.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.0
 [v2.0.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.0.0
 [v1.0.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v1.0.0
