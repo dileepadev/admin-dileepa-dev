@@ -1,6 +1,6 @@
 {
   "name": "admin-dileepa-dev",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Admin dashboard for managing personal website and API content.",
   "author": {
     "name": "Dileepa Bandara",
@@ -27,7 +27,7 @@
   "dependencies": {
     "clsx": "^2.1.1",
     "lucide-react": "^0.563.0",
-    "next": "16.3.2",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
@@ -40,7 +40,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.3.2",
+    "eslint-config-next": "16.5.3",
     "openapi-typescript": "^7.13.0",
     "prettier": "^3.8.1",
     "prettier-plugin-tailwindcss": "^0.7.2",

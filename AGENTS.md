@@ -70,7 +70,7 @@ either file.
 - One gitignored `.env` copied from `.env.example`; keep the API setting server-side.
 
 The installed versions in `package.json` and `package-lock.json` are the authority.
-No dependency upgrade is part of the visual v2.1.0 release.
+No dependency upgrade was part of the visual v2.1.0 release. v2.1.1 is the Next.js security update.
 
 ## Coding standards
 
