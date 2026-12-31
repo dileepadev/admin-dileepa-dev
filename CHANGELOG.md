@@ -11,7 +11,7 @@ Changes are organized into the following categories:
 
 ## [Unreleased]
 
-Unreleased changes go here.
+- Changes for the next release are available in development branches.
 
 ## [v2.1.1] - 2026-12-31
 
@@ -19,14 +19,14 @@ Unreleased changes go here.
 > A security update, matching the Next.js version `dileepa-dev` moves to. No screen, action or API
 > call changes. See [issue #13](https://github.com/dileepadev/admin-dileepa-dev/issues/13).
 
-### Security
+### Changed - v2.1.1
 
 - Next.js 16.3.2 → 16.5.3, with the affected transitive packages. `npm audit` reports no known
   vulnerabilities.
 
 ## [v2.1.0] - 2026-11-03
 
-### Changed
+### Changed - v2.1.0
 
 - Adopt the monochrome design contract: medium-weight headings, three text
   contrast levels, capsule controls and panel/card surfaces in Carbon and Paper.
@@ -44,7 +44,7 @@ Unreleased changes go here.
 - Record the vendored source and font-loading adaptation; update release scope,
   package/lockfile version and repository instructions.
 
-### Fixed
+### Fixed - v2.1.0
 
 - Resolve the Manrope and JetBrains Mono aliases on the body where `next/font`
   supplies them, so the UI and data no longer fall back to system fonts.
@@ -310,14 +310,14 @@ limit, offset }` on collections, `{ error: { code, message, details } }` on fail
 
 <!-- e.g., -->
 <!-- Unreleased -->
-<!-- v2.1.0 -->
 <!-- v2.0.0 -->
-<!-- v1.1.0 -->
+<!-- v2.1.1 -->
+<!-- v2.1.0 -->
 <!-- v1.0.0 -->
 <!-- v0.0.1 -->
 
 [Unreleased]: https://github.com/dileepadev/admin-dileepa-dev/branches
-[v2.1.1]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.1
-[v2.1.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.0
-[v2.0.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.0.0
 [v1.0.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v1.0.0
+[v2.0.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.0.0
+[v2.1.0]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.0
+[v2.1.1]: https://github.com/dileepadev/admin-dileepa-dev/releases/tag/v2.1.1
